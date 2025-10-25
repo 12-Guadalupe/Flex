@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.contenedor {
+    display: flex;
+    border: 3px solid #333;
+    height: 300px;
+    margin: 30px auto;
+    width: 80%;
+    background-color: #fff;
+}
+
+.item {
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+    width: 100px;
+    text-align: center;
+}
+
+/* Colores diferentes */
+.item1 { background-color: #e74c3c; order: 3; }
+.item2 { background-color: #3498db; order: 1; }
+.item3 { background-color: #2ecc71; order: 5; }
+.item4 { background-color: #f1c40f; order: 2; }
+.item5 { background-color: #9b59b6; order: 4; }
+
+/* === COMBINACIÓN 1 === */
+.contenedor.uno {
+    flex-direction: row;          /* Dirección: horizontal */
+    justify-content: center;      /* Centrado horizontal */
+    align-items: center;          /* Centrado vertical */
+    flex-wrap: nowrap;            /* No se envuelven */
+}
+
+/* === COMBINACIÓN 2 === */
+.contenedor.dos {
+    flex-direction: column;       /* Dirección: vertical */
+    justify-content: space-between; /* Espaciado entre elementos */
+    align-items: stretch;         /* Estirados */
+    flex-wrap: nowrap;
+}
+
+/* === COMBINACIÓN 3 === */
+.contenedor.tres {
+    flex-direction: row;
+    justify-content: space-around; /* Espaciado uniforme */
+    align-items: flex-end;         /* Alineados al final */
+    flex-wrap: wrap;               /* Permitir salto de línea */
+}
